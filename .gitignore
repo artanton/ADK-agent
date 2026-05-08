@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.adk/
+
+# Cloud shell / IDE
+.cache/
+.codeoss/
+.cloud-code/
+.local/
+.gemini/
+
+# VSCode
+.vscode/
+
+# logs
+*.log
+
+
